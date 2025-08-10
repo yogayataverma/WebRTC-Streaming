@@ -11,7 +11,6 @@ This platform enables real-time video conferencing and streaming using cutting-e
 - **Real-time Video Streaming**: Low-latency, high-quality video streaming using WebRTC
 - **MediaSoup Integration**: (SFU) for efficient multi-party video calls
 - **HLS Support**: HTTP Live Streaming for broader device compatibility
-- **Auto Grid Layout**: Dynamic video layout adjusts based on the number of participants
 - **Dual Streaming Modes**:
   - **Stream Mode**: Broadcast your camera/microphone to others
   - **Watch Mode**: View streams from other participants
@@ -57,5 +56,3 @@ The frontend will be available at http://localhost:3000 with the following pages
 ### For Viewers:
 1. Navigate to the **Watch** page
 2. Browse available live streams
-3. Click on any stream to start watching
-4. Enjoy real-time video content
